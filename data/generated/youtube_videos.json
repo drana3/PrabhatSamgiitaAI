@@ -5145,6 +5145,27 @@
     }
   },
   {
+    "song_number": 2109,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Keno Dure Jao Bare Bare - Prabhat Sangeet song #2109 - Singer - Barnajit Paul",
+    "url": "https://www.youtube.com/watch?v=o8tM30v6W4g",
+    "embed_url": "https://www.youtube-nocookie.com/embed/o8tM30v6W4g",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "o8tM30v6W4g",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 2110,
     "kind": "video",
     "provider": "youtube",
@@ -5351,6 +5372,27 @@
       "rights_status": "embed_only",
       "availability_status": "available",
       "match_score": 0.962,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2149,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Kabe Tumi Asbe Priya - Prabhat Sangeet song #2149 - Singer - Subhendu Das",
+    "url": "https://www.youtube.com/watch?v=0P3B2hF7v20",
+    "embed_url": "https://www.youtube-nocookie.com/embed/0P3B2hF7v20",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "0P3B2hF7v20",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
       "match_method": "explicit_song_number_marker"
     }
   },
