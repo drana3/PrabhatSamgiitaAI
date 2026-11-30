@@ -5502,6 +5502,27 @@
     }
   },
   {
+    "song_number": 2244,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Rekha Anko Dilo Alo - Prabhat Sangeet song #2244",
+    "url": "https://www.youtube.com/watch?v=Qs5anf2SQ40",
+    "embed_url": "https://www.youtube-nocookie.com/embed/Qs5anf2SQ40",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "Qs5anf2SQ40",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.953,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 2245,
     "kind": "video",
     "provider": "youtube",
@@ -5870,6 +5891,27 @@
     "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
     "metadata_json": {
       "external_id": "G_GrHgAXGbY",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2381,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Keno Je Ele Keno Ba Gele - Prabhat Sangeet song #2381 - Singer - Saurabh Chakraborty",
+    "url": "https://www.youtube.com/watch?v=rmtqXo2APcI",
+    "embed_url": "https://www.youtube-nocookie.com/embed/rmtqXo2APcI",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "rmtqXo2APcI",
       "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
       "channel_name": "AMPS Spirituality",
       "source_status": "verified_community",
@@ -6485,6 +6527,27 @@
       "rights_status": "embed_only",
       "availability_status": "available",
       "match_score": 0.947,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2472,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Kache Eso - Prabhat Sangeet song #2472 - Singer - Pooja Chakraborty",
+    "url": "https://www.youtube.com/watch?v=wCw1Lo529RM",
+    "embed_url": "https://www.youtube-nocookie.com/embed/wCw1Lo529RM",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "wCw1Lo529RM",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.94,
       "match_method": "explicit_song_number_marker"
     }
   },
