@@ -4347,6 +4347,27 @@
     }
   },
   {
+    "song_number": 1409,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Tumi Eso Mama - Prabhat Sangeet song #1409",
+    "url": "https://www.youtube.com/watch?v=auI-OMwRNEQ",
+    "embed_url": "https://www.youtube-nocookie.com/embed/auI-OMwRNEQ",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "auI-OMwRNEQ",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.95,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 1412,
     "kind": "video",
     "provider": "youtube",
@@ -5922,6 +5943,27 @@
     }
   },
   {
+    "song_number": 2382,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Ankhir Badal - Prabhat Sangeet song #2382 - Singer - Saurabh Chakraborty",
+    "url": "https://www.youtube.com/watch?v=txPikrpIkFA",
+    "embed_url": "https://www.youtube-nocookie.com/embed/txPikrpIkFA",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "txPikrpIkFA",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.941,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 2384,
     "kind": "video",
     "provider": "youtube",
@@ -5933,6 +5975,27 @@
     "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
     "metadata_json": {
       "external_id": "A8YZuMnq1po",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2386,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Kon Ajana Theke Esecho Arunaloke - Prabhat Sangeet song #2386 - Singer - Saurabh Chakraborty",
+    "url": "https://www.youtube.com/watch?v=9ebQd0wINoo",
+    "embed_url": "https://www.youtube-nocookie.com/embed/9ebQd0wINoo",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "9ebQd0wINoo",
       "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
       "channel_name": "AMPS Spirituality",
       "source_status": "verified_community",
@@ -6548,6 +6611,48 @@
       "rights_status": "embed_only",
       "availability_status": "available",
       "match_score": 0.94,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2474,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Kon Ajana Loke - Prabhat Sangeet song #2474 - Singer - Pooja Chakraborty",
+    "url": "https://www.youtube.com/watch?v=sWKdaEc5Czc",
+    "embed_url": "https://www.youtube-nocookie.com/embed/sWKdaEc5Czc",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "sWKdaEc5Czc",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.947,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2475,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Anader Ei Samarohe - Prabhat Sangeet song #2475 - Singer - Pooja Chakraborty",
+    "url": "https://www.youtube.com/watch?v=h0xWESw6HMY",
+    "embed_url": "https://www.youtube-nocookie.com/embed/h0xWESw6HMY",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "h0xWESw6HMY",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.941,
       "match_method": "explicit_song_number_marker"
     }
   },
@@ -7235,6 +7340,27 @@
     "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
     "metadata_json": {
       "external_id": "pWCspbKBd8A",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2560,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Utala Pavane Madhu Vane - Prabhat Sangeet song #2560 - Singer - Tanishka Sarkar",
+    "url": "https://www.youtube.com/watch?v=HfbDHItRUew",
+    "embed_url": "https://www.youtube-nocookie.com/embed/HfbDHItRUew",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "HfbDHItRUew",
       "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
       "channel_name": "AMPS Spirituality",
       "source_status": "verified_community",
