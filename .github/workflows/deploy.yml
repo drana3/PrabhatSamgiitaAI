@@ -1,26 +1,9 @@
 name: Deploy
 
+# Old Azure deploy (Container Apps + Static Web Apps). The live app no longer runs on Azure.
+# Since 2026-12-10 this workflow runs only when someone starts it by hand: no push trigger,
+# and the YouTube watcher no longer starts it.
 on:
-  push:
-    branches:
-      - main
-    paths-ignore:
-      # Docs, editor config, and mobile-only pushes should not burn a full
-      # verify/E2E/Azure cycle. Mobile unit tests + EAS live in mobile-preview.yml
-      # (separate dependency tree — do not run apps/mobile tests in Deploy).
-      - "docs/**"
-      - "**.md"
-      - ".cursor/**"
-      - ".cursorignore"
-      - "apps/mobile/**"
-      - ".github/workflows/mobile-preview.yml"
-      - ".github/workflows/mobile-release.yml"
-      - ".github/MOBILE_BUILD_SETUP.md"
-      - "scripts/sync-mobile-eas-env.sh"
-      - "scripts/sync-mobile-github-secrets.sh"
-      - "scripts/android-*.sh"
-      - "scripts/ios-*.sh"
-      - "scripts/verify-mobile-build-secrets.sh"
   workflow_dispatch:
     inputs:
       deploy_api:
