@@ -4578,6 +4578,27 @@
     }
   },
   {
+    "song_number": 1438,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Vasanta Phula Vane - Prabhat Sangeet song #1438",
+    "url": "https://www.youtube.com/watch?v=zEf6Pid03QU",
+    "embed_url": "https://www.youtube-nocookie.com/embed/zEf6Pid03QU",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "zEf6Pid03QU",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.954,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 1440,
     "kind": "video",
     "provider": "youtube",
@@ -6086,6 +6107,48 @@
       "rights_status": "embed_only",
       "availability_status": "available",
       "match_score": 1.0,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2393,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Priitite Esecho Bhuvana Bharecho - Prabhat Sangeet song #2393 - Singer - Tania Dam",
+    "url": "https://www.youtube.com/watch?v=wjicW1u0Vzc",
+    "embed_url": "https://www.youtube-nocookie.com/embed/wjicW1u0Vzc",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "wjicW1u0Vzc",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.958,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2394,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Tumi Esecho - Prabhat Sangeet song #2394 - Singer - Manas Bhattacharjee",
+    "url": "https://www.youtube.com/watch?v=KbkIPg4kjzc",
+    "embed_url": "https://www.youtube-nocookie.com/embed/KbkIPg4kjzc",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "KbkIPg4kjzc",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.94,
       "match_method": "explicit_song_number_marker"
     }
   },
