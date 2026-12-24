@@ -6846,6 +6846,27 @@
     }
   },
   {
+    "song_number": 2489,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Sei Krishna Rajani Esechilo - Prabhat Sangeet song #2489 - Singer - Sangeeta Thakur",
+    "url": "https://www.youtube.com/watch?v=IpLkasa1Geg",
+    "embed_url": "https://www.youtube-nocookie.com/embed/IpLkasa1Geg",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "IpLkasa1Geg",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.949,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 2491,
     "kind": "video",
     "provider": "youtube",
@@ -6962,6 +6983,27 @@
     "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
     "metadata_json": {
       "external_id": "YMS49wW0lP8",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2498,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Alor Raunge Maner Raunge - Prabhat Sangeet song #2498 - Singer - Sangeeta Thakur",
+    "url": "https://www.youtube.com/watch?v=FpDzLsRdkqs",
+    "embed_url": "https://www.youtube-nocookie.com/embed/FpDzLsRdkqs",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "FpDzLsRdkqs",
       "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
       "channel_name": "AMPS Spirituality",
       "source_status": "verified_community",
@@ -7829,6 +7871,27 @@
       "rights_status": "embed_only",
       "availability_status": "available",
       "match_score": 1.0,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2577,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Tumi Ele Dhulir Saunsare - Prabhat Sangeet song #2577 - Singer - Tanishka Sarkar",
+    "url": "https://www.youtube.com/watch?v=PLAsOyk8TBs",
+    "embed_url": "https://www.youtube-nocookie.com/embed/PLAsOyk8TBs",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "PLAsOyk8TBs",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.946,
       "match_method": "explicit_song_number_marker"
     }
   },
