@@ -4641,6 +4641,27 @@
     }
   },
   {
+    "song_number": 1447,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Phagun Keno - Prabhat Sangeet song #1447",
+    "url": "https://www.youtube.com/watch?v=9GsWEsgGj0U",
+    "embed_url": "https://www.youtube-nocookie.com/embed/9GsWEsgGj0U",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "9GsWEsgGj0U",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.958,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 1455,
     "kind": "video",
     "provider": "youtube",
