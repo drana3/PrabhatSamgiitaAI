@@ -4662,6 +4662,27 @@
     }
   },
   {
+    "song_number": 1448,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "O Go Rajar Raja - Prabhat Sangeet song #1448",
+    "url": "https://www.youtube.com/watch?v=qw89HP9sUMU",
+    "embed_url": "https://www.youtube-nocookie.com/embed/qw89HP9sUMU",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "qw89HP9sUMU",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 1455,
     "kind": "video",
     "provider": "youtube",
@@ -8946,6 +8967,27 @@
     }
   },
   {
+    "song_number": 2664,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Bhanu Bhore Bore Chilo More - Prabhat Sangeet song #2664 - Singer - Gunatita Dutta",
+    "url": "https://www.youtube.com/watch?v=OK_qeaCSNtk",
+    "embed_url": "https://www.youtube-nocookie.com/embed/OK_qeaCSNtk",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "OK_qeaCSNtk",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.951,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 2666,
     "kind": "video",
     "provider": "youtube",
@@ -9614,6 +9656,27 @@
       "rights_status": "embed_only",
       "availability_status": "available",
       "match_score": 0.949,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2718,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Sona Jhara E Jyotsna Nishiithe - Prabhat Sangeet song #2718 - Singer - Pradiipta Das Kundu",
+    "url": "https://www.youtube.com/watch?v=rTFCekJ68Cw",
+    "embed_url": "https://www.youtube-nocookie.com/embed/rTFCekJ68Cw",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "rTFCekJ68Cw",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
       "match_method": "explicit_song_number_marker"
     }
   },
