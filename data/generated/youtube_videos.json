@@ -9870,6 +9870,27 @@
     }
   },
   {
+    "song_number": 2731,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Kon Atiite Jege Chile - Prabhat Sangeet song #2731 - Singer - Pradiipta Das Kundu",
+    "url": "https://www.youtube.com/watch?v=3UunAz4BiG0",
+    "embed_url": "https://www.youtube-nocookie.com/embed/3UunAz4BiG0",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "3UunAz4BiG0",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 2732,
     "kind": "video",
     "provider": "youtube",
@@ -9923,6 +9944,27 @@
     "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
     "metadata_json": {
       "external_id": "vEk-Ub4C-kA",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2735,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Asite Na Cao Eso Na - Prabhat Sangeet song #2735 - Singer - Gunatita Dutta",
+    "url": "https://www.youtube.com/watch?v=nlyex2a3mHo",
+    "embed_url": "https://www.youtube-nocookie.com/embed/nlyex2a3mHo",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "nlyex2a3mHo",
       "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
       "channel_name": "AMPS Spirituality",
       "source_status": "verified_community",
