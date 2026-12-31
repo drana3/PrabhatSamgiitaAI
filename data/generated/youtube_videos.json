@@ -4683,6 +4683,27 @@
     }
   },
   {
+    "song_number": 1454,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Kata Kal Tava Patha Ceye Rabo - Prabhat Sangeet song #1454",
+    "url": "https://www.youtube.com/watch?v=2e6p5DaQj7E",
+    "embed_url": "https://www.youtube-nocookie.com/embed/2e6p5DaQj7E",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "2e6p5DaQj7E",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 1455,
     "kind": "video",
     "provider": "youtube",
@@ -10353,6 +10374,27 @@
     }
   },
   {
+    "song_number": 2757,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Raungiin Parii Elo Jiivane - Prabhat Sangeet song #2757 - Singer - Pradiipta Das Kundu",
+    "url": "https://www.youtube.com/watch?v=vsfIaw4X890",
+    "embed_url": "https://www.youtube-nocookie.com/embed/vsfIaw4X890",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "vsfIaw4X890",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 2758,
     "kind": "video",
     "provider": "youtube",
@@ -10374,6 +10416,27 @@
     }
   },
   {
+    "song_number": 2760,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Tumi Esechile - Prabhat Sangeet song #2760 - Singer - Chancharika Biswas",
+    "url": "https://www.youtube.com/watch?v=4Qtk-LXOOYQ",
+    "embed_url": "https://www.youtube-nocookie.com/embed/4Qtk-LXOOYQ",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "4Qtk-LXOOYQ",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 0.933,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
     "song_number": 2764,
     "kind": "video",
     "provider": "youtube",
@@ -10391,6 +10454,27 @@
       "rights_status": "embed_only",
       "availability_status": "available",
       "match_score": 0.945,
+      "match_method": "explicit_song_number_marker"
+    }
+  },
+  {
+    "song_number": 2765,
+    "kind": "video",
+    "provider": "youtube",
+    "title": "Jabe Yadi Jeo Cale - Prabhat Sangeet song #2765 - Singer - Chancharika Biswas",
+    "url": "https://www.youtube.com/watch?v=h7JBY8cFdJw",
+    "embed_url": "https://www.youtube-nocookie.com/embed/h7JBY8cFdJw",
+    "verification_status": "verified",
+    "source_url": "https://www.youtube.com/@AMPS0521spirituality/videos",
+    "notes": "Embedded from the allow-listed AMPS spirituality channel; not re-hosted.",
+    "metadata_json": {
+      "external_id": "h7JBY8cFdJw",
+      "channel_id": "UCzJy4vdGKx6gzP782-5buOQ",
+      "channel_name": "AMPS Spirituality",
+      "source_status": "verified_community",
+      "rights_status": "embed_only",
+      "availability_status": "available",
+      "match_score": 1.0,
       "match_method": "explicit_song_number_marker"
     }
   },
